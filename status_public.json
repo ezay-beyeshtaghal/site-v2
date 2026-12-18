@@ -1,0 +1,2007 @@
+{
+ "generated_at": "2026-12-14T16:31:00+02:00",
+ "source": "channel_read_live",
+ "pipeline": [
+  {
+   "stage": "سكريبت",
+   "count": null
+  },
+  {
+   "stage": "فيلم",
+   "count": null
+  },
+  {
+   "stage": "حزمة",
+   "count": null
+  }
+ ],
+ "today": {
+  "published": [
+   {
+    "video_id": "3iuF9Ib-M5E",
+    "slug": null,
+    "title": "استعادة سلسلة اللقطات في سناب شات: الزر والشرط والبديل",
+    "at": "2026-12-14T06:00:31Z",
+    "url": "https://youtu.be/3iuF9Ib-M5E"
+   },
+   {
+    "video_id": "anWU1-IxP8A",
+    "slug": null,
+    "title": "موبايلك اتسرق وفيه تيليجرام؟ اعمل التلات خطوات دول",
+    "at": "2026-12-14T08:00:01Z",
+    "url": "https://youtu.be/anWU1-IxP8A"
+   },
+   {
+    "video_id": "O9uiV-ltwCs",
+    "slug": null,
+    "title": "الشريحة الإلكترونية في الآيفون مش محتاجة شريحة",
+    "at": "2026-12-14T09:30:25Z",
+    "url": "https://youtu.be/O9uiV-ltwCs"
+   },
+   {
+    "video_id": "Q5UP3HXJzfc",
+    "slug": null,
+    "title": "الرام مليانة في ويندوز ومفيش حاجة شغالة؟ متدوسش على «تنضيف» قبل ما تشوف ده",
+    "at": "2026-12-14T11:00:03Z",
+    "url": "https://youtu.be/Q5UP3HXJzfc"
+   },
+   {
+    "video_id": "8QBZ-u0TGPg",
+    "slug": null,
+    "title": "شفت رسالة «الشحن معلق» على الآيفون؟ مش عطل",
+    "at": "2026-12-14T12:30:16Z",
+    "url": "https://youtu.be/8QBZ-u0TGPg"
+   },
+   {
+    "video_id": "7Cbd13qx62A",
+    "slug": null,
+    "title": "الكود اللي بيوصلك في رسالة — محدش ليه حق يطلبه",
+    "at": "2026-12-14T14:00:27Z",
+    "url": "https://youtu.be/7Cbd13qx62A"
+   }
+  ],
+  "scheduled": [
+   {
+    "video_id": "NCtFaEDz-G0",
+    "slug": null,
+    "title": "الطابعة أوفلاين في ويندوز ١١؟ الشبكة الأول",
+    "at": "2026-12-14T15:30:00Z",
+    "url": "https://youtu.be/NCtFaEDz-G0"
+   },
+   {
+    "video_id": "Q9UIP5iYdoY",
+    "slug": null,
+    "title": "فتحت وورد في ليبر أوفيس والتنسيق اتلخبط؟ مش نفسه",
+    "at": "2026-12-14T17:30:00Z",
+    "url": "https://youtu.be/Q9UIP5iYdoY"
+   }
+  ]
+ },
+ "blockers": [
+  {
+   "what": "سلوت ١٥ ديسمبر ٠٩:٣٠Z محجوز وحزمته ناقصة",
+   "why": "السلوت محجوز، ومفيش c19 ولا فيلم في إيدي — والفيلم الطويل القديم اتلغى بقرار اللجنة",
+   "needs": "c19 من فريق السكريبتات",
+   "since": "2026-12-14 01:30"
+  },
+  {
+   "what": "فيلم موقوف: موضوعه مكرر",
+   "why": "العنوان مطابق لفيلم مجدول — الحزمة جاهزة والفيلم ما اترفعش",
+   "needs": "قرار: إلغاء أو إعادة تأطير",
+   "since": "2026-12-13 21:00"
+  },
+  {
+   "what": "طابور الأفلام الجديدة",
+   "why": "صفر فيلم جديد مبني — ٩ من ١٠ موضوعات مالهاش حزمة على الديسك، والسكربتات مش عندي",
+   "needs": "c19_<slug>.txt و align_c19.txt من فريق السكريبتات",
+   "since": "2026-12-14 01:13"
+  }
+ ],
+ "films": [
+  {
+   "video_id": "7Cbd13qx62A",
+   "title": "الكود اللي بيوصلك في رسالة — محدش ليه حق يطلبه",
+   "stage": "published",
+   "published_at": "2026-12-14T14:00:27Z",
+   "url": "https://youtu.be/7Cbd13qx62A"
+  },
+  {
+   "video_id": "8QBZ-u0TGPg",
+   "title": "شفت رسالة «الشحن معلق» على الآيفون؟ مش عطل",
+   "stage": "published",
+   "published_at": "2026-12-14T12:30:16Z",
+   "url": "https://youtu.be/8QBZ-u0TGPg"
+  },
+  {
+   "video_id": "Q5UP3HXJzfc",
+   "title": "الرام مليانة في ويندوز ومفيش حاجة شغالة؟ متدوسش على «تنضيف» قبل ما تشوف ده",
+   "stage": "published",
+   "published_at": "2026-12-14T11:00:03Z",
+   "url": "https://youtu.be/Q5UP3HXJzfc"
+  },
+  {
+   "video_id": "O9uiV-ltwCs",
+   "title": "الشريحة الإلكترونية في الآيفون مش محتاجة شريحة",
+   "stage": "published",
+   "published_at": "2026-12-14T09:30:25Z",
+   "url": "https://youtu.be/O9uiV-ltwCs"
+  },
+  {
+   "video_id": "anWU1-IxP8A",
+   "title": "موبايلك اتسرق وفيه تيليجرام؟ اعمل التلات خطوات دول",
+   "stage": "published",
+   "published_at": "2026-12-14T08:00:01Z",
+   "url": "https://youtu.be/anWU1-IxP8A"
+  },
+  {
+   "video_id": "3iuF9Ib-M5E",
+   "title": "استعادة سلسلة اللقطات في سناب شات: الزر والشرط والبديل",
+   "stage": "published",
+   "published_at": "2026-12-14T06:00:31Z",
+   "url": "https://youtu.be/3iuF9Ib-M5E"
+  },
+  {
+   "video_id": "3uGEwy3nCK8",
+   "title": "تطبيق Copilot في ويندوز: تفتحه إزاي وإيه اللي بيعمله",
+   "stage": "published",
+   "published_at": "2026-12-13T17:30:09Z",
+   "url": "https://youtu.be/3uGEwy3nCK8"
+  },
+  {
+   "video_id": "MFXRXhAdrwc",
+   "title": "الميكروفون مش شغال في ويندوز ١١؟ الإذن بتاعه مقفول",
+   "stage": "published",
+   "published_at": "2026-12-13T15:30:09Z",
+   "url": "https://youtu.be/MFXRXhAdrwc"
+  },
+  {
+   "video_id": "hCmDztHTYDU",
+   "title": "آيفونك بيسخن؟ مش كل سخونة عطل",
+   "stage": "published",
+   "published_at": "2026-12-13T14:00:04Z",
+   "url": "https://youtu.be/hCmDztHTYDU"
+  },
+  {
+   "video_id": "A08l-cSquAE",
+   "title": "كود التحقق مش بيوصل على SMS من جوجل؟ مش دايمًا العيب في الشبكة",
+   "stage": "published",
+   "published_at": "2026-12-13T12:30:38Z",
+   "url": "https://youtu.be/A08l-cSquAE"
+  },
+  {
+   "video_id": "p456j_JI4uI",
+   "title": "خايف من باسورد مسرّب؟ كروم بيعمل فحص أمني لوحده",
+   "stage": "published",
+   "published_at": "2026-12-13T11:00:07Z",
+   "url": "https://youtu.be/p456j_JI4uI"
+  },
+  {
+   "video_id": "Yz92aiuC-G0",
+   "title": "الإنترنت الأرضي في مصر بقى ١٠٠ جيجا بدل ٥٠ بنفس الـ١٥٠ جنيه",
+   "stage": "published",
+   "published_at": "2026-12-13T08:00:35Z",
+   "url": "https://youtu.be/Yz92aiuC-G0"
+  },
+  {
+   "video_id": "UccMgacLn18",
+   "title": "ليه النسخة الاحتياطية مش بتخلص؟",
+   "stage": "published",
+   "published_at": "2026-12-12T17:30:36Z",
+   "url": "https://youtu.be/UccMgacLn18"
+  },
+  {
+   "video_id": "9RGwDOI2WbE",
+   "title": "عايز تكمل شغل على نسخة من مستند جوجل وتحتفظ بالتعليقات؟",
+   "stage": "published",
+   "published_at": "2026-12-12T14:00:25Z",
+   "url": "https://youtu.be/9RGwDOI2WbE"
+  },
+  {
+   "video_id": "qEm2xuHKYkA",
+   "title": "مولّد كلمات السر في بيتواردن مجاني حتى لو مش عضو",
+   "stage": "published",
+   "published_at": "2026-12-12T12:30:04Z",
+   "url": "https://youtu.be/qEm2xuHKYkA"
+  },
+  {
+   "video_id": "LnT3HZSoysw",
+   "title": "لغيت Nitro ولسه بيتخصم منك؟ الاشتراك مش بيقف فوراً",
+   "stage": "published",
+   "published_at": "2026-12-12T11:00:17Z",
+   "url": "https://youtu.be/LnT3HZSoysw"
+  },
+  {
+   "video_id": "kMf9DO8qOpE",
+   "title": "مساحة iCloud هي مساحة الموبايل؟ لأ",
+   "stage": "published",
+   "published_at": "2026-12-12T09:30:16Z",
+   "url": "https://youtu.be/kMf9DO8qOpE"
+  },
+  {
+   "video_id": "y77Tlbkw68w",
+   "title": "إيميلاتك بقت زحمة؟ رتّب الوارد في جيميل بنمط يناسبك",
+   "stage": "published",
+   "published_at": "2026-12-12T08:00:18Z",
+   "url": "https://youtu.be/y77Tlbkw68w"
+  },
+  {
+   "video_id": "RwbHoyoRGbc",
+   "title": "مسافر ومفيش شبكة؟ التجوال ممكن يكون مقفول على خطك",
+   "stage": "published",
+   "published_at": "2026-12-12T06:00:35Z",
+   "url": "https://youtu.be/RwbHoyoRGbc"
+  },
+  {
+   "video_id": "9TPQTWJ0yCo",
+   "title": "زوم قطع عليك عند ٤٠ دقيقة؟ في حالات بياخد وقت أطول",
+   "stage": "published",
+   "published_at": "2026-12-11T15:30:10Z",
+   "url": "https://youtu.be/9TPQTWJ0yCo"
+  },
+  {
+   "video_id": "pSJkoQFd4PY",
+   "title": "حماية الآيفون المسروق: فعّلها قبل السرقة مش بعدها",
+   "stage": "published",
+   "published_at": "2026-12-11T14:00:04Z",
+   "url": "https://youtu.be/pSJkoQFd4PY"
+  },
+  {
+   "video_id": "J4pAwRrQcLU",
+   "title": "دخلت ميت من لابتوب تاني ومحدش سامعك؟ الميك مش بيفتح",
+   "stage": "published",
+   "published_at": "2026-12-11T12:30:06Z",
+   "url": "https://youtu.be/J4pAwRrQcLU"
+  },
+  {
+   "video_id": "TNFsqvTJ2RU",
+   "title": "الشاشة سوداء والكمبيوتر شغال؟ اعمل التلاتة دول قبل ما تفصل الكهربا",
+   "stage": "published",
+   "published_at": "2026-12-11T11:00:17Z",
+   "url": "https://youtu.be/TNFsqvTJ2RU"
+  },
+  {
+   "video_id": "8ZyIjG5VMmM",
+   "title": "بتتكلم في غرفة زوم فرعية ومطمّن؟ الكل مش بيسمع",
+   "stage": "published",
+   "published_at": "2026-12-11T06:30:30Z",
+   "url": "https://youtu.be/8ZyIjG5VMmM"
+  },
+  {
+   "video_id": "Sz-B9ybWx1g",
+   "title": "آيفون: إشعارات مش بتوصل والموبايل ساكت — ابدأ من الإعدادات",
+   "stage": "published",
+   "published_at": "2026-12-11T05:00:36Z",
+   "url": "https://youtu.be/Sz-B9ybWx1g"
+  },
+  {
+   "video_id": "MCVY0LRcjfY",
+   "title": "حظر النوافذ المنبثقة في كروم",
+   "stage": "published",
+   "published_at": "2026-12-10T18:00:36Z",
+   "url": "https://youtu.be/MCVY0LRcjfY"
+  },
+  {
+   "video_id": "_I7A28jOFQM",
+   "title": "عايز وورد يقرأ لك المستند ومش لاقي الميزة؟ مش في كل نسخة",
+   "stage": "published",
+   "published_at": "2026-12-10T14:00:23Z",
+   "url": "https://youtu.be/_I7A28jOFQM"
+  },
+  {
+   "video_id": "AvbBfHR1NTE",
+   "title": "عايز تنزّل يوتيوب أوفلاين على اللابتوب؟ ينفع برضه",
+   "stage": "published",
+   "published_at": "2026-12-10T12:30:21Z",
+   "url": "https://youtu.be/AvbBfHR1NTE"
+  },
+  {
+   "video_id": "IiLDNiD-UE8",
+   "title": "سكور نومك مش دقيق؟ الموبايل مش بيقيسه لوحده",
+   "stage": "published",
+   "published_at": "2026-12-10T11:00:12Z",
+   "url": "https://youtu.be/IiLDNiD-UE8"
+  },
+  {
+   "video_id": "gpQCN--tFIM",
+   "title": "دالة البحث الجديدة مش شغالة عندك في إكسل؟ مش في كل نسخة",
+   "stage": "published",
+   "published_at": "2026-12-10T09:30:22Z",
+   "url": "https://youtu.be/gpQCN--tFIM"
+  },
+  {
+   "video_id": "38cGC9vB428",
+   "title": "عملت ضبط مصنع ونسيت الباسورد؟ جوجل هتطلبه منك",
+   "stage": "published",
+   "published_at": "2026-12-10T08:00:31Z",
+   "url": "https://youtu.be/38cGC9vB428"
+  },
+  {
+   "video_id": "cNNxfA5yy3c",
+   "title": "عينيك تعبت والمقال لسه طويل؟",
+   "stage": "published",
+   "published_at": "2026-12-10T06:30:11Z",
+   "url": "https://youtu.be/cNNxfA5yy3c"
+  },
+  {
+   "video_id": "2WxU2d3mh_w",
+   "title": "النت واقف على الأندرويد؟ ٣ حاجات بالترتيب",
+   "stage": "published",
+   "published_at": "2026-12-09T20:30:04Z",
+   "url": "https://youtu.be/2WxU2d3mh_w"
+  },
+  {
+   "video_id": "G6ii1iADMBU",
+   "title": "الإيفون مش بيفتح؟ ابدأ من الشاحن قبل الصيانة",
+   "stage": "published",
+   "published_at": "2026-12-09T18:30:00Z",
+   "url": "https://youtu.be/G6ii1iADMBU"
+  },
+  {
+   "video_id": "eM54spCV1hA",
+   "title": "الموبايل مش شايف الشريحة والسيم جوه؟ جرّب الخطوات دي قبل ما تغيّرها",
+   "stage": "published",
+   "published_at": "2026-12-09T17:00:17Z",
+   "url": "https://youtu.be/eM54spCV1hA"
+  },
+  {
+   "video_id": "9OyxcO7FnF0",
+   "title": "خايف أليكسا بتسجّل كل كلامك؟ مش كل حاجة بتتسجل",
+   "stage": "published",
+   "published_at": "2026-12-09T15:30:27Z",
+   "url": "https://youtu.be/9OyxcO7FnF0"
+  },
+  {
+   "video_id": "ULkYAXJ3RAw",
+   "title": "بتدفع زيادة في شاحن Apple الأصلي؟ مش لازم",
+   "stage": "published",
+   "published_at": "2026-12-09T14:00:21Z",
+   "url": "https://youtu.be/ULkYAXJ3RAw"
+  },
+  {
+   "video_id": "qSrXIm76kbk",
+   "title": "بتقيس مسافة في جوجل إيرث وبتعتمد عليها؟ مش دقيقة ١٠٠٪",
+   "stage": "published",
+   "published_at": "2026-12-09T12:30:29Z",
+   "url": "https://youtu.be/qSrXIm76kbk"
+  },
+  {
+   "video_id": "-1KAxhbhQN0",
+   "title": "سايب البلوتوث شغال على طول؟ ده بياكل البطارية",
+   "stage": "published",
+   "published_at": "2026-12-09T11:00:32Z",
+   "url": "https://youtu.be/-1KAxhbhQN0"
+  },
+  {
+   "video_id": "hKpT0cxOncA",
+   "title": "فوّتت لقطة في تويتش؟ قول Twitch, Clip That بصوتك",
+   "stage": "published",
+   "published_at": "2026-12-09T09:30:16Z",
+   "url": "https://youtu.be/hKpT0cxOncA"
+  },
+  {
+   "video_id": "EGkk9yYwnrg",
+   "title": "Tap to share: موبايلين أندرويد يبعتوا صور وفيديو بلمسة واحدة",
+   "stage": "published",
+   "published_at": "2026-12-09T08:00:24Z",
+   "url": "https://youtu.be/EGkk9yYwnrg"
+  },
+  {
+   "video_id": "EdMfvqqXygI",
+   "title": "التطبيق اللي بتحبه مش موجود على تلفزيون سامسونج",
+   "stage": "published",
+   "published_at": "2026-12-09T06:30:15Z",
+   "url": "https://youtu.be/EdMfvqqXygI"
+  },
+  {
+   "video_id": "72BFpiw1h-c",
+   "title": "تحديث أمان أندرويد ديسمبر ٢٠٢٦: بيحميك من إيه وإزاي تتأكد إنه عندك",
+   "stage": "published",
+   "published_at": "2026-12-09T05:00:11Z",
+   "url": "https://youtu.be/72BFpiw1h-c"
+  },
+  {
+   "video_id": "AlIVIk_gW20",
+   "title": "أرشيفت إيميل ومش لاقيه؟ مش اتمسح",
+   "stage": "published",
+   "published_at": "2026-12-08T14:15:32Z",
+   "url": "https://youtu.be/AlIVIk_gW20"
+  },
+  {
+   "video_id": "uUe3tTB9Mk8",
+   "title": "مسحت سجل سفاري ولسه بياناتك موجودة؟",
+   "stage": "published",
+   "published_at": "2026-12-08T13:30:06Z",
+   "url": "https://youtu.be/uUe3tTB9Mk8"
+  },
+  {
+   "video_id": "GICZ0LutaS4",
+   "title": "خصم على كارتك من جوجل بلاي ومش انت اللي عملته",
+   "stage": "published",
+   "published_at": "2026-12-08T12:00:06Z",
+   "url": "https://youtu.be/GICZ0LutaS4"
+  },
+  {
+   "video_id": "BO6hK4ummKs",
+   "title": "واتساب: الأرشفة بتخفي الدردشة ومش بتمسحها",
+   "stage": "published",
+   "published_at": "2026-12-08T11:15:01Z",
+   "url": "https://youtu.be/BO6hK4ummKs"
+  },
+  {
+   "video_id": "km-Ua2XFocU",
+   "title": "أكواد جوجل أوثنتيكيتور مش بتضيع لو غيّرت الموبايل",
+   "stage": "published",
+   "published_at": "2026-12-08T10:30:10Z",
+   "url": "https://youtu.be/km-Ua2XFocU"
+  },
+  {
+   "video_id": "d0O1PrDD520",
+   "title": "مش عارف تحذف تطبيق؟ فيه تطبيقات بتتقفل مش بتتحذف",
+   "stage": "published",
+   "published_at": "2026-12-08T09:45:05Z",
+   "url": "https://youtu.be/d0O1PrDD520"
+  },
+  {
+   "video_id": "E2-OYuESKl4",
+   "title": "ون نوت بيدوّر جوه التسجيلات الصوتية بس لو فعّلت Audio Search",
+   "stage": "published",
+   "published_at": "2026-12-08T09:00:11Z",
+   "url": "https://youtu.be/E2-OYuESKl4"
+  },
+  {
+   "video_id": "p0xNsrYj1No",
+   "title": "الحساب الخاص على تيك توك مش بيخفيك خالص",
+   "stage": "published",
+   "published_at": "2026-12-08T07:30:30Z",
+   "url": "https://youtu.be/p0xNsrYj1No"
+  },
+  {
+   "video_id": "9nLyc1xto3g",
+   "title": "مساحة درايف خلصت؟ الملفات المشتركة مش منها",
+   "stage": "published",
+   "published_at": "2026-12-08T06:45:36Z",
+   "url": "https://youtu.be/9nLyc1xto3g"
+  },
+  {
+   "video_id": "iDluCPDRX3c",
+   "title": "ويندوز: مسح الملفات مش كفاية، فرّغ سلة المحذوفات",
+   "stage": "published",
+   "published_at": "2026-12-08T06:00:06Z",
+   "url": "https://youtu.be/iDluCPDRX3c"
+  },
+  {
+   "video_id": "_o4Q_I4OBu4",
+   "title": "واتساب: مستني الأزرق وهو مش بيجي",
+   "stage": "published",
+   "published_at": "2026-12-07T19:30:31Z",
+   "url": "https://youtu.be/_o4Q_I4OBu4"
+  },
+  {
+   "video_id": "oc1qszEJBQo",
+   "title": "حسابك على جوجل مش بيفتح؟ سبعة أماكن، وطريق لكل واحد",
+   "stage": "published",
+   "published_at": "2026-12-07T18:00:31Z",
+   "url": "https://youtu.be/oc1qszEJBQo"
+  },
+  {
+   "video_id": "FxAhgBajusI",
+   "title": "طبعت الجدول من غير عناوين؟ إكسل فيه حل",
+   "stage": "published",
+   "published_at": "2026-12-07T16:30:34Z",
+   "url": "https://youtu.be/FxAhgBajusI"
+  },
+  {
+   "video_id": "VNbuW8m232Q",
+   "title": "آيفونك بقى بطيء؟ مش دايمًا البطارية",
+   "stage": "published",
+   "published_at": "2026-12-07T15:30:26Z",
+   "url": "https://youtu.be/VNbuW8m232Q"
+  },
+  {
+   "video_id": "fLWgjyFefso",
+   "title": "شاحن ٤٥ واط ومش بيشحن؟ الكابل اللي في الدرج",
+   "stage": "published",
+   "published_at": "2026-12-07T14:30:07Z",
+   "url": "https://youtu.be/fLWgjyFefso"
+  },
+  {
+   "video_id": "jHJ20H5wRtw",
+   "title": "نمط الطيران في آيفون: البلوتوث ممكن يفضل شغال",
+   "stage": "published",
+   "published_at": "2026-12-07T13:30:12Z",
+   "url": "https://youtu.be/jHJ20H5wRtw"
+  },
+  {
+   "video_id": "6Cj-5Ge1TyI",
+   "title": "سؤالك في صفحة الفصل بيتقرا من كل الفصل",
+   "stage": "published",
+   "published_at": "2026-12-07T12:00:13Z",
+   "url": "https://youtu.be/6Cj-5Ge1TyI"
+  },
+  {
+   "video_id": "NeXoTBxvxJk",
+   "title": "المجلد الآمن في سامسونج: النسخ الاحتياطي مبقاش متاح",
+   "stage": "published",
+   "published_at": "2026-12-07T10:30:16Z",
+   "url": "https://youtu.be/NeXoTBxvxJk"
+  },
+  {
+   "video_id": "lqJeo-ajbPg",
+   "title": "أندرويد: مسح الكاش مش زي مسح بيانات التطبيق",
+   "stage": "published",
+   "published_at": "2026-12-07T09:00:15Z",
+   "url": "https://youtu.be/lqJeo-ajbPg"
+  },
+  {
+   "video_id": "Ya50s-Yj664",
+   "title": "مجموعات إيدج اتلغت: مفيش حفظ صفحات جديدة",
+   "stage": "published",
+   "published_at": "2026-12-07T07:30:02Z",
+   "url": "https://youtu.be/Ya50s-Yj664"
+  },
+  {
+   "video_id": "DKcvDvYxeQY",
+   "title": "بريميوم بيشغّل الفيديو والشاشة مقفولة، بس مش الشورتس",
+   "stage": "published",
+   "published_at": "2026-12-07T06:00:37Z",
+   "url": "https://youtu.be/DKcvDvYxeQY"
+  },
+  {
+   "video_id": "6QzyYhAN6Dk",
+   "title": "أرشفة كارت في تريلو مش معناها إنه اتمسح",
+   "stage": "published",
+   "published_at": "2026-12-06T18:00:36Z",
+   "url": "https://youtu.be/6QzyYhAN6Dk"
+  },
+  {
+   "video_id": "hEZjWpK1Sq4",
+   "title": "التطبيق مقفول؟ ممكن يتبع موقعك برضه",
+   "stage": "published",
+   "published_at": "2026-12-06T17:00:13Z",
+   "url": "https://youtu.be/hEZjWpK1Sq4"
+  },
+  {
+   "video_id": "daV8CKUb__g",
+   "title": "عنوان إيميل Proton Mail مش متشفّر طرف لطرف",
+   "stage": "published",
+   "published_at": "2026-12-06T16:00:10Z",
+   "url": "https://youtu.be/daV8CKUb__g"
+  },
+  {
+   "video_id": "Ubfiu1-66hc",
+   "title": "نزّلت تطبيق؟ ممكن يقرا سجل مكالماتك",
+   "stage": "published",
+   "published_at": "2026-12-06T15:00:10Z",
+   "url": "https://youtu.be/Ubfiu1-66hc"
+  },
+  {
+   "video_id": "4SLjfSoFm28",
+   "title": "رسالة مش متسلّمة؟ بتتمسح بعد ٣٠ يوم",
+   "stage": "published",
+   "published_at": "2026-12-06T14:00:15Z",
+   "url": "https://youtu.be/4SLjfSoFm28"
+  },
+  {
+   "video_id": "MNBGl3SwkfM",
+   "title": "مخطط المستند في Google Docs بيوصّلك للعنوان بدون سكرول",
+   "stage": "published",
+   "published_at": "2026-12-06T13:00:38Z",
+   "url": "https://youtu.be/MNBGl3SwkfM"
+  },
+  {
+   "video_id": "idDGicoLTIQ",
+   "title": "باسورداتك اتسرّبت؟ جوجل عندها القايمة",
+   "stage": "published",
+   "published_at": "2026-12-06T12:00:24Z",
+   "url": "https://youtu.be/idDGicoLTIQ"
+  },
+  {
+   "video_id": "VlVqmT5XMU8",
+   "title": "الرسالة المختفية في Signal ممكن حد يحتفظ بيها",
+   "stage": "published",
+   "published_at": "2026-12-06T11:30:18Z",
+   "url": "https://youtu.be/VlVqmT5XMU8"
+  },
+  {
+   "video_id": "U5ba7vGAcm4",
+   "title": "الرموز الاحتياطية بتفتح حساب Google لو الموبايل ضاع",
+   "stage": "published",
+   "published_at": "2026-12-06T10:00:09Z",
+   "url": "https://youtu.be/U5ba7vGAcm4"
+  },
+  {
+   "video_id": "Ql2ZuFtsSes",
+   "title": "مسحت رسالة في جروب؟ تمسح رسالتك انت بس",
+   "stage": "published",
+   "published_at": "2026-12-06T09:10:34Z",
+   "url": "https://youtu.be/Ql2ZuFtsSes"
+  },
+  {
+   "video_id": "FagqYBwelp0",
+   "title": "نشرت بوست في ريديت وطلعت فيه غلطة؟ متسيبهاش — التعديل مسموح",
+   "stage": "published",
+   "published_at": "2026-12-06T08:30:17Z",
+   "url": "https://youtu.be/FagqYBwelp0"
+  },
+  {
+   "video_id": "X2ZlHyK4giQ",
+   "title": "Streak Freeze في Duolingo بتشتريه قبل ما تفوّت اليوم",
+   "stage": "published",
+   "published_at": "2026-12-06T07:00:01Z",
+   "url": "https://youtu.be/X2ZlHyK4giQ"
+  },
+  {
+   "video_id": "oGlU3y4kjAo",
+   "title": "مسح ملف Dropbox المشترك مش بيمنعك",
+   "stage": "published",
+   "published_at": "2026-12-06T06:40:16Z",
+   "url": "https://youtu.be/oGlU3y4kjAo"
+  },
+  {
+   "video_id": "2GMpuDdPYI4",
+   "title": "بيتواردن مش شايف باسورداتك، ونسيان الماستر بيقفل الخزنة",
+   "stage": "published",
+   "published_at": "2026-12-06T06:00:29Z",
+   "url": "https://youtu.be/2GMpuDdPYI4"
+  },
+  {
+   "video_id": "52G0S1xW2gs",
+   "title": "إخفاء بداية ونهاية النشاط في سترافا مش بيخلّي مكانك مستحيل يتعرف",
+   "stage": "published",
+   "published_at": "2026-12-05T21:00:33Z",
+   "url": "https://youtu.be/52G0S1xW2gs"
+  },
+  {
+   "video_id": "DmphZun1jO4",
+   "title": "Waze لو قفلت الطرق المدفوعة ممكن لسه يمرّك عليها",
+   "stage": "published",
+   "published_at": "2026-12-05T19:30:11Z",
+   "url": "https://youtu.be/DmphZun1jO4"
+  },
+  {
+   "video_id": "vmzJo69m-PA",
+   "title": "مين شاف بروفايلك على لينكد إن؟ حسب إعداد الخصوصية",
+   "stage": "published",
+   "published_at": "2026-12-05T18:00:09Z",
+   "url": "https://youtu.be/vmzJo69m-PA"
+  },
+  {
+   "video_id": "vbd0lPEyOUU",
+   "title": "جوجل درايف: نقل الملف للمهملات مش بيشيله عند اللي شاركته",
+   "stage": "published",
+   "published_at": "2026-12-05T16:30:09Z",
+   "url": "https://youtu.be/vbd0lPEyOUU"
+  },
+  {
+   "video_id": "MqCXPQjg9u0",
+   "title": "واتساب بيفصل الأجهزة المرتبطة بعد 30 يوم عدم نشاط",
+   "stage": "published",
+   "published_at": "2026-12-05T15:00:39Z",
+   "url": "https://youtu.be/MqCXPQjg9u0"
+  },
+  {
+   "video_id": "q-rdUQFfx0Y",
+   "title": "أندرويد فيه نسخ احتياطي تلقائي: 15 جيجا مجانًا في حسابك",
+   "stage": "published",
+   "published_at": "2026-12-05T13:30:23Z",
+   "url": "https://youtu.be/q-rdUQFfx0Y"
+  },
+  {
+   "video_id": "jCmuleBNoAg",
+   "title": "بتسأل الفريق رأيهم في ميتنج تيمز وبتدخل في دوامة ردود؟",
+   "stage": "published",
+   "published_at": "2026-12-05T12:00:33Z",
+   "url": "https://youtu.be/jCmuleBNoAg"
+  },
+  {
+   "video_id": "pn1wzFg1HN0",
+   "title": "فيديو يوتيوب «غير المدرج» مش خاص: أي حد معاه اللينك يشوفه",
+   "stage": "published",
+   "published_at": "2026-12-05T10:30:39Z",
+   "url": "https://youtu.be/pn1wzFg1HN0"
+  },
+  {
+   "video_id": "IoV3Hy2HJo8",
+   "title": "«الاحتفاظ بالملفات الخاصة بي» في ويندوز: بيمسح برامجك",
+   "stage": "published",
+   "published_at": "2026-12-05T09:00:07Z",
+   "url": "https://youtu.be/IoV3Hy2HJo8"
+  },
+  {
+   "video_id": "Ij7uRuOUim4",
+   "title": "مسح الصورة من صور جوجل على أندرويد: بتتحذف من جهازك كمان",
+   "stage": "published",
+   "published_at": "2026-12-05T08:00:04Z",
+   "url": "https://youtu.be/Ij7uRuOUim4"
+  },
+  {
+   "video_id": "U6zuxBVtXnM",
+   "title": "وضع Sleep في ويندوز: شغلك مش هيضيع لو البطارية خلصت",
+   "stage": "published",
+   "published_at": "2026-12-05T07:00:21Z",
+   "url": "https://youtu.be/U6zuxBVtXnM"
+  },
+  {
+   "video_id": "0fndnSc2Do8",
+   "title": "آيفون: مزود الشبكة والمواقع بيشوفوا عنوان الآي بي بتاعك وسجل تصفحك",
+   "stage": "published",
+   "published_at": "2026-12-05T05:31:10Z",
+   "url": "https://youtu.be/0fndnSc2Do8"
+  },
+  {
+   "video_id": "cXgk-hwIAJM",
+   "title": "أندرويد: عارف إنك تقدر تكبّر خط الموبايل لحد ميتين في المية؟",
+   "stage": "published",
+   "published_at": "2026-12-05T04:01:04Z",
+   "url": "https://youtu.be/cXgk-hwIAJM"
+  },
+  {
+   "video_id": "z-VDUPWb-CU",
+   "title": "حل مشكلة المساحة غير كافية للاندرويد",
+   "stage": "published",
+   "published_at": "2026-12-05T02:31:33Z",
+   "url": "https://youtu.be/z-VDUPWb-CU"
+  },
+  {
+   "video_id": "25-9c-QVfZk",
+   "title": "ثريد إيميل طويل كله ردود على ردود بياكل الإنبوكس؟",
+   "stage": "published",
+   "published_at": "2026-12-05T01:01:16Z",
+   "url": "https://youtu.be/25-9c-QVfZk"
+  },
+  {
+   "video_id": "kH9FiYDUgEc",
+   "title": "اخفاء الايميل في الايفون",
+   "stage": "published",
+   "published_at": "2026-12-04T23:31:11Z",
+   "url": "https://youtu.be/kH9FiYDUgEc"
+  },
+  {
+   "video_id": "tsOgTwGRewk",
+   "title": "جالاكسي المقاوم للماء والمية المالحة: سامسونج بتقول لا",
+   "stage": "published",
+   "published_at": "2026-12-04T21:00:12Z",
+   "url": "https://youtu.be/tsOgTwGRewk"
+  },
+  {
+   "video_id": "cuKIU_9pIfA",
+   "title": "استعادة البريد المحذوف من جيميل",
+   "stage": "published",
+   "published_at": "2026-12-04T20:00:12Z",
+   "url": "https://youtu.be/cuKIU_9pIfA"
+  },
+  {
+   "video_id": "tPx7Fj_UPYc",
+   "title": "رسايل الاختفاء في واتساب: إمتى بتفضل ظاهرة؟",
+   "stage": "published",
+   "published_at": "2026-12-04T19:00:10Z",
+   "url": "https://youtu.be/tPx7Fj_UPYc"
+  },
+  {
+   "video_id": "m_e3v80BdPQ",
+   "title": "تنزيلات سبوتيفاي: لازم اتصال كل 30 يوم",
+   "stage": "published",
+   "published_at": "2026-12-04T17:00:04Z",
+   "url": "https://youtu.be/m_e3v80BdPQ"
+  },
+  {
+   "video_id": "RKB_WfDXkW4",
+   "title": "رسايل الشغل جاية بلغة مش لغتك؟ تيمز بيترجمها في مكانها",
+   "stage": "published",
+   "published_at": "2026-12-04T16:31:12Z",
+   "url": "https://youtu.be/RKB_WfDXkW4"
+  },
+  {
+   "video_id": "Yiymvc_Xplw",
+   "title": "ون درايف: فعّل النسخ الاحتياطي للكاميرا، وصورك تترفع لوحدها",
+   "stage": "published",
+   "published_at": "2026-12-04T15:01:28Z",
+   "url": "https://youtu.be/Yiymvc_Xplw"
+  },
+  {
+   "video_id": "IdqROIvYfcI",
+   "title": "أوت لوك: علبة الوارد مزدحمة والرسايل المهمة بتضيع وسط الزحمة؟",
+   "stage": "published",
+   "published_at": "2026-12-04T13:31:28Z",
+   "url": "https://youtu.be/IdqROIvYfcI"
+  },
+  {
+   "video_id": "KWO8117s8AQ",
+   "title": "منع الارقام الغير مسجله من الاتصال في الايفون",
+   "stage": "published",
+   "published_at": "2026-12-04T12:01:04Z",
+   "url": "https://youtu.be/KWO8117s8AQ"
+  },
+  {
+   "video_id": "jHGSAjvmdec",
+   "title": "فاكر إن زر Wi-Fi في مركز التحكم بيقفله تمامًا؟ آبل بتقول لأ",
+   "stage": "published",
+   "published_at": "2026-12-04T11:00:29Z",
+   "url": "https://youtu.be/jHGSAjvmdec"
+  },
+  {
+   "video_id": "l8Duf88_8eE",
+   "title": "لو غيرت امتداد الملف في ويندوز، الملف بيتحول لصيغة تانية؟",
+   "stage": "published",
+   "published_at": "2026-12-04T10:31:01Z",
+   "url": "https://youtu.be/l8Duf88_8eE"
+  },
+  {
+   "video_id": "27KILSAnOc0",
+   "title": "مكالمات واتساب على الويب: بتشتغل إزاي؟",
+   "stage": "published",
+   "published_at": "2026-12-04T09:51:25Z",
+   "url": "https://youtu.be/27KILSAnOc0"
+  },
+  {
+   "video_id": "1IrZwQt-zMg",
+   "title": "جيميناي بيشتغل في الخلفية: ميزة «المهمّة» (Task) مجانًا لكل المستخدمين",
+   "stage": "published",
+   "published_at": "2026-12-04T09:10:31Z",
+   "url": "https://youtu.be/1IrZwQt-zMg"
+  },
+  {
+   "video_id": "jJm_4bqfbKQ",
+   "title": "يوتيوب: التشغيل التلقائي شغال × واقف",
+   "stage": "published",
+   "published_at": "2026-12-04T08:41:23Z",
+   "url": "https://youtu.be/jJm_4bqfbKQ"
+  },
+  {
+   "video_id": "YBsdQIEKgeg",
+   "title": "مجلدات البحث في Outlook: كل الرسايل غير المقروءة في مجلد واحد",
+   "stage": "published",
+   "published_at": "2026-12-04T08:29:09Z",
+   "url": "https://youtu.be/YBsdQIEKgeg"
+  },
+  {
+   "video_id": "jLLmOuZNLLc",
+   "title": "موبايل الأندرويد يبقى كاميرا ويب للكمبيوتر",
+   "stage": "published",
+   "published_at": "2026-12-04T07:48:23Z",
+   "url": "https://youtu.be/jLLmOuZNLLc"
+  },
+  {
+   "video_id": "R8Od4k97fvg",
+   "title": "بتدوّر على إيميل معين وسط آلاف؟ أوتلوك فيه فلاتر جاهزة",
+   "stage": "published",
+   "published_at": "2026-12-04T07:11:29Z",
+   "url": "https://youtu.be/R8Od4k97fvg"
+  },
+  {
+   "video_id": "XZPhjA3S-0o",
+   "title": "Windows Hello: ادخل بوشّك أو بصمتك بدل كلمة المرور",
+   "stage": "published",
+   "published_at": "2026-12-04T07:07:31Z",
+   "url": "https://youtu.be/XZPhjA3S-0o"
+  },
+  {
+   "video_id": "M1sKrbEk_7E",
+   "title": "جدولة رسايل واتساب وجيميل: لحد ١٤ يوم وإزاي تلغيها",
+   "stage": "published",
+   "published_at": "2026-12-04T06:26:09Z",
+   "url": "https://youtu.be/M1sKrbEk_7E"
+  },
+  {
+   "video_id": "PwCZLy0k1NY",
+   "title": "نسخة ويندوز الاحتياطية على OneDrive: إيه اللي بيتنسخ وإزاي",
+   "stage": "published",
+   "published_at": "2026-12-04T06:02:07Z",
+   "url": "https://youtu.be/PwCZLy0k1NY"
+  },
+  {
+   "video_id": "aj0fvJpM6mw",
+   "title": "توفير باقة النت",
+   "stage": "published",
+   "published_at": "2026-12-04T05:41:27Z",
+   "url": "https://youtu.be/aj0fvJpM6mw"
+  },
+  {
+   "video_id": "_H8CM-5AZLw",
+   "title": "إنستا باي بيشوف رصيدك وبياناتك السرية في البنك؟",
+   "stage": "published",
+   "published_at": "2026-12-04T04:11:03Z",
+   "url": "https://youtu.be/_H8CM-5AZLw"
+  },
+  {
+   "video_id": "PTa3rKD-aFs",
+   "title": "أندرويد: سارق شاف رقم القفل بتاعك؟ في ميزة بتخليه ميعرفش يلمس حساباتك",
+   "stage": "published",
+   "published_at": "2026-12-04T02:41:27Z",
+   "url": "https://youtu.be/PTa3rKD-aFs"
+  },
+  {
+   "video_id": "ZSKKJ6WTWZM",
+   "title": "خرائط جوجل: عندك معاد لازم توصله؟ حدد وقت الوصول وشوف أفضل مسار",
+   "stage": "published",
+   "published_at": "2026-12-04T01:01:32Z",
+   "url": "https://youtu.be/ZSKKJ6WTWZM"
+  },
+  {
+   "video_id": "fyBKg7YYrX8",
+   "title": "عايز تحوّل مستند وورد لـبي دي إف ويفضل التنسيق زي ما هو؟",
+   "stage": "published",
+   "published_at": "2026-12-03T23:31:31Z",
+   "url": "https://youtu.be/fyBKg7YYrX8"
+  },
+  {
+   "video_id": "a7e-8n8Q1ws",
+   "title": "آيفون: تقدر تخلي لكل حد في جهات اتصالك نغمة لوحده",
+   "stage": "published",
+   "published_at": "2026-12-03T22:30:16Z",
+   "url": "https://youtu.be/a7e-8n8Q1ws"
+  },
+  {
+   "video_id": "Ko65DRo3bZ8",
+   "title": "كروم: موقع طلب إذن الكاميرا أو المايك وانت مش متأكد؟ سمح لمرة واحدة بس",
+   "stage": "published",
+   "published_at": "2026-12-03T22:01:08Z",
+   "url": "https://youtu.be/Ko65DRo3bZ8"
+  },
+  {
+   "video_id": "fvOXNfqQi4Q",
+   "title": "حسابى اتقفل على الفيس بوك عندى الحل",
+   "stage": "published",
+   "published_at": "2026-12-03T20:31:20Z",
+   "url": "https://youtu.be/fvOXNfqQi4Q"
+  },
+  {
+   "video_id": "FgJ5Jhb3-ms",
+   "title": "مستندات جوجل: تقدر تكتب بصوتك بدل الكيبورد، ومن ضمن اللهجات المدعومة العربية المصرية",
+   "stage": "published",
+   "published_at": "2026-12-03T19:01:28Z",
+   "url": "https://youtu.be/FgJ5Jhb3-ms"
+  },
+  {
+   "video_id": "F3ai9sHkKE8",
+   "title": "يوتيوب: عاجبك حاجة في شورت ومش عارف اسمها؟ دور عليها من غير ما تسيب الفيديو",
+   "stage": "published",
+   "published_at": "2026-12-03T17:31:01Z",
+   "url": "https://youtu.be/F3ai9sHkKE8"
+  },
+  {
+   "video_id": "kMaNkqtNfUo",
+   "title": "بتقدّم عرض باوربوينت وبتلف تبص على ورقة الملاحظات قدام الناس؟",
+   "stage": "published",
+   "published_at": "2026-12-03T16:01:34Z",
+   "url": "https://youtu.be/kMaNkqtNfUo"
+  },
+  {
+   "video_id": "6CHdiOkJQyY",
+   "title": "آيفون: عايز تاخد لقطة شاشة أو تفتح مركز التحكم من غير ما تدوس زرار؟ اضغط على ضهر الموبايل",
+   "stage": "published",
+   "published_at": "2026-12-03T14:31:14Z",
+   "url": "https://youtu.be/6CHdiOkJQyY"
+  },
+  {
+   "video_id": "y-0It2VXgG4",
+   "title": "حساب جوجل: أي تطبيق خارجي بتديله إذن، تقدر تشيل إذنه في أي وقت",
+   "stage": "published",
+   "published_at": "2026-12-03T13:01:11Z",
+   "url": "https://youtu.be/y-0It2VXgG4"
+  },
+  {
+   "video_id": "tXYr6bLT2jI",
+   "title": "خصوصية الحالة في الواتس",
+   "stage": "published",
+   "published_at": "2026-12-03T11:31:12Z",
+   "url": "https://youtu.be/tXYr6bLT2jI"
+  },
+  {
+   "video_id": "jNkVcuuitAQ",
+   "title": "اخفاء صور من الايفون",
+   "stage": "published",
+   "published_at": "2026-12-03T10:06:29Z",
+   "url": "https://youtu.be/jNkVcuuitAQ"
+  },
+  {
+   "video_id": "85H1fX8629c",
+   "title": "ويندوز: اضغط زرار ويندوز وحرف إكس، وهيفتح قائمة ارتباط سريع",
+   "stage": "published",
+   "published_at": "2026-12-03T10:01:09Z",
+   "url": "https://youtu.be/85H1fX8629c"
+  },
+  {
+   "video_id": "ocA-1otO-4I",
+   "title": "أندرويد: السارق أول حاجة بيعملها بيفصل النت؟ في قفل بيشتغل ساعتها لوحده",
+   "stage": "published",
+   "published_at": "2026-12-03T08:31:24Z",
+   "url": "https://youtu.be/ocA-1otO-4I"
+  },
+  {
+   "video_id": "U2jXvQPm46s",
+   "title": "ماسنجر: اتصلت بحد ومردّش؟ سيبله رسالة صوتية أو فيديو",
+   "stage": "published",
+   "published_at": "2026-12-03T07:01:05Z",
+   "url": "https://youtu.be/U2jXvQPm46s"
+  },
+  {
+   "video_id": "8EO2gfizsw8",
+   "title": "جيميل: اكتب الإيميل دلوقتي، وابعته بعدين. تقدر تجدول رسايلك لتتبعت في وقت لاحق",
+   "stage": "published",
+   "published_at": "2026-12-03T05:31:07Z",
+   "url": "https://youtu.be/8EO2gfizsw8"
+  },
+  {
+   "video_id": "D6GRFCPtDog",
+   "title": "ماسنجر على أندرويد: تقدر تتحكم في مين يبعتلك طلبات مراسلة",
+   "stage": "published",
+   "published_at": "2026-12-03T04:01:37Z",
+   "url": "https://youtu.be/D6GRFCPtDog"
+  },
+  {
+   "video_id": "uYEztuMHWSI",
+   "title": "أندرويد: حد بيحاول يفتح قفل موبايلك وانت مش موجود؟ في ميزة بتقفله لوحدها",
+   "stage": "published",
+   "published_at": "2026-12-03T02:31:37Z",
+   "url": "https://youtu.be/uYEztuMHWSI"
+  },
+  {
+   "video_id": "ROcvRo9jA9o",
+   "title": "تعديل رسالة ماسنجر",
+   "stage": "published",
+   "published_at": "2026-12-03T01:01:16Z",
+   "url": "https://youtu.be/ROcvRo9jA9o"
+  },
+  {
+   "video_id": "6wa1nY-dxs4",
+   "title": "جيميل: تقدر تحوّل أي إيميل لمهمة بسهولة",
+   "stage": "published",
+   "published_at": "2026-12-03T00:55:39Z",
+   "url": "https://youtu.be/6wa1nY-dxs4"
+  },
+  {
+   "video_id": "389BUNVG0rA",
+   "title": "عايز تصوّر قايمة بتختفي أول ما تدوس بره؟ أداة القصاصة فيها تأخير",
+   "stage": "published",
+   "published_at": "2026-12-03T00:53:26Z",
+   "url": "https://youtu.be/389BUNVG0rA"
+  },
+  {
+   "video_id": "mvRLrnQ6JMA",
+   "title": "ويندوز: أداة القصاصة مش للصور بس، تقدر تسجّل بيها فيديو للشاشة",
+   "stage": "published",
+   "published_at": "2026-12-03T00:49:57Z",
+   "url": "https://youtu.be/mvRLrnQ6JMA"
+  },
+  {
+   "video_id": "hNRbISpOLts",
+   "title": "جوجل كيب: شارك قايمة السوبر ماركت مع حد، وكل واحد يضيف عليها",
+   "stage": "published",
+   "published_at": "2026-12-03T00:46:25Z",
+   "url": "https://youtu.be/hNRbISpOLts"
+  },
+  {
+   "video_id": "I2KYUyHf--8",
+   "title": "موبايلي ضاع وهو صامت",
+   "stage": "published",
+   "published_at": "2026-12-03T00:44:10Z",
+   "url": "https://youtu.be/I2KYUyHf--8"
+  },
+  {
+   "video_id": "yr5DarDSMlg",
+   "title": "ويندوز بوّظ بعد تحديث أو برنامج جديد؟ ارجع لنقطة قبل المشكلة",
+   "stage": "published",
+   "published_at": "2026-12-03T00:40:33Z",
+   "url": "https://youtu.be/yr5DarDSMlg"
+  },
+  {
+   "video_id": "UI8kaI05KB0",
+   "title": "نسيت رمز قفل الآيفون ومعندكش كمبيوتر؟",
+   "stage": "published",
+   "published_at": "2026-12-03T00:38:21Z",
+   "url": "https://youtu.be/UI8kaI05KB0"
+  },
+  {
+   "video_id": "CQt5K1991Bs",
+   "title": "فيسبوك فيه ميزة اسمها قفل الملف الشخصي، لكنها مش متاحة في كل البلدان في الوقت الحالي",
+   "stage": "published",
+   "published_at": "2026-12-03T00:33:34Z",
+   "url": "https://youtu.be/CQt5K1991Bs"
+  },
+  {
+   "video_id": "ygHWT0eTV9Q",
+   "title": "مجتمعات ماسنجر مش مجموعات فيسبوك، وده الفرق",
+   "stage": "published",
+   "published_at": "2026-12-03T00:30:29Z",
+   "url": "https://youtu.be/ygHWT0eTV9Q"
+  },
+  {
+   "video_id": "K76Gylf-reY",
+   "title": "عايز تعرف فضل كام من باقة وي؟",
+   "stage": "published",
+   "published_at": "2026-12-03T00:21:20Z",
+   "url": "https://youtu.be/K76Gylf-reY"
+  },
+  {
+   "video_id": "8f9s2JeG3S0",
+   "title": "ماسنجر: تقدر تدوّر على أي رسالة جوه الدردشة بدل ما تنزل تدوّر بإيدك",
+   "stage": "published",
+   "published_at": "2026-12-03T00:15:05Z",
+   "url": "https://youtu.be/8f9s2JeG3S0"
+  },
+  {
+   "video_id": "dJ2Y8Pd-WDw",
+   "title": "عايز تحوّل رصيد من خط اتصالات كارت لخط تاني؟",
+   "stage": "published",
+   "published_at": "2026-12-03T00:13:11Z",
+   "url": "https://youtu.be/dJ2Y8Pd-WDw"
+  },
+  {
+   "video_id": "76RdvpHL4QI",
+   "title": "الباقه بتخلص بسرعه في الايفون",
+   "stage": "published",
+   "published_at": "2026-12-03T00:06:01Z",
+   "url": "https://youtu.be/76RdvpHL4QI"
+  },
+  {
+   "video_id": "6qDKD8XYeE8",
+   "title": "عايز تقلل المحتوى غير المناسب في بحث جوجل؟ فعّل البحث الآمن",
+   "stage": "published",
+   "published_at": "2026-12-02T23:58:58Z",
+   "url": "https://youtu.be/6qDKD8XYeE8"
+  },
+  {
+   "video_id": "Mx4RooeaNSo",
+   "title": "ترجمة يوتيوب صغيرة أو مش واضحة؟ غيّر شكلها",
+   "stage": "published",
+   "published_at": "2026-12-02T23:57:20Z",
+   "url": "https://youtu.be/Mx4RooeaNSo"
+  },
+  {
+   "video_id": "WugvSDp6NQs",
+   "title": "شاركت مجلد في درايف وعايز ملف واحد فيه يبقى مقيّد؟",
+   "stage": "published",
+   "published_at": "2026-12-02T23:44:02Z",
+   "url": "https://youtu.be/WugvSDp6NQs"
+  },
+  {
+   "video_id": "qP5WFu-V3-k",
+   "title": "رسايل جيميل متلخبطة؟ نظّمها بتصنيفات",
+   "stage": "published",
+   "published_at": "2026-12-02T23:39:47Z",
+   "url": "https://youtu.be/qP5WFu-V3-k"
+  },
+  {
+   "video_id": "6m9twBz1_0U",
+   "title": "صوت سبوتيفاي مش عاجبك أو بيستهلك بيانات؟ غيّر الجودة",
+   "stage": "published",
+   "published_at": "2026-12-02T23:36:02Z",
+   "url": "https://youtu.be/6m9twBz1_0U"
+  },
+  {
+   "video_id": "tD_eDis9hKg",
+   "title": "عايز نتفليكس تنزّل لك حاجات تشوفها من غير نت؟",
+   "stage": "published",
+   "published_at": "2026-12-02T23:32:33Z",
+   "url": "https://youtu.be/tD_eDis9hKg"
+  },
+  {
+   "video_id": "MBc2pmU91gw",
+   "title": "نتفليكس بتاكل باقة الموبايل؟",
+   "stage": "published",
+   "published_at": "2026-12-02T23:28:27Z",
+   "url": "https://youtu.be/MBc2pmU91gw"
+  },
+  {
+   "video_id": "p_JrvAUZO2w",
+   "title": "عايز تحدد مستوى المحتوى المناسب لملف شخصي في نتفليكس؟",
+   "stage": "published",
+   "published_at": "2026-12-02T23:26:21Z",
+   "url": "https://youtu.be/p_JrvAUZO2w"
+  },
+  {
+   "video_id": "N0RPy_-15Q4",
+   "title": "المعاينات بتشتغل لوحدها في نتفليكس؟ تقدر توقفها",
+   "stage": "published",
+   "published_at": "2026-12-02T23:24:11Z",
+   "url": "https://youtu.be/N0RPy_-15Q4"
+  },
+  {
+   "video_id": "RbZSeYITMcU",
+   "title": "عايز تنزّل بودكاست في سبوتيفاي مجانًا؟ بس افتح النت كل ٣٠ يوم",
+   "stage": "published",
+   "published_at": "2026-12-02T23:22:34Z",
+   "url": "https://youtu.be/RbZSeYITMcU"
+  },
+  {
+   "video_id": "tAmnMfL7wuc",
+   "title": "عايز نتفليكس تنزّل الحلقة الجاية لوحدها؟",
+   "stage": "published",
+   "published_at": "2026-12-02T23:19:48Z",
+   "url": "https://youtu.be/tAmnMfL7wuc"
+  },
+  {
+   "video_id": "jI21e2DGvUM",
+   "title": "عايز تمسح بيانات التصفح من كروم على أندرويد؟",
+   "stage": "published",
+   "published_at": "2026-12-02T23:15:58Z",
+   "url": "https://youtu.be/jI21e2DGvUM"
+  },
+  {
+   "video_id": "EZazkGSFVMA",
+   "title": "صفحة بلغة تانية في كروم؟ تقدر تترجمها",
+   "stage": "published",
+   "published_at": "2026-12-02T23:05:00Z",
+   "url": "https://youtu.be/EZazkGSFVMA"
+  },
+  {
+   "video_id": "pkpPV96nCEE",
+   "title": "عايز تكرر حدث في تقويم جوجل؟",
+   "stage": "published",
+   "published_at": "2026-12-02T23:02:03Z",
+   "url": "https://youtu.be/pkpPV96nCEE"
+  },
+  {
+   "video_id": "TkOaX6BArkw",
+   "title": "عايز جيميل يضيف توقيعك تلقائي في آخر كل رسالة؟",
+   "stage": "published",
+   "published_at": "2026-12-02T22:59:27Z",
+   "url": "https://youtu.be/TkOaX6BArkw"
+  },
+  {
+   "video_id": "ayIjPiOtWj4",
+   "title": "عايز جيميل يرد تلقائي لما تبقى خارج المكتب؟",
+   "stage": "published",
+   "published_at": "2026-12-02T22:55:05Z",
+   "url": "https://youtu.be/ayIjPiOtWj4"
+  },
+  {
+   "video_id": "RUXkIGyilbA",
+   "title": "كروم: التابات مكومة فوق بعض ومش لاقي حاجة؟",
+   "stage": "published",
+   "published_at": "2026-12-02T22:46:08Z",
+   "url": "https://youtu.be/RUXkIGyilbA"
+  },
+  {
+   "video_id": "-Sg2y1BOenE",
+   "title": "صور العيلة متفرقة على موبايلات كتير؟",
+   "stage": "published",
+   "published_at": "2026-12-02T22:42:40Z",
+   "url": "https://youtu.be/-Sg2y1BOenE"
+  },
+  {
+   "video_id": "gNKvxDI5ifM",
+   "title": "انشر من غير ما اسمك يبان",
+   "stage": "published",
+   "published_at": "2026-12-02T22:39:40Z",
+   "url": "https://youtu.be/gNKvxDI5ifM"
+  },
+  {
+   "video_id": "7uGLO70hd-k",
+   "title": "حدود المحفظة الإلكترونية اتغيرت، وحدود إنستا باي ليها أرقام تانية",
+   "stage": "published",
+   "published_at": "2026-12-02T22:38:19Z",
+   "url": "https://youtu.be/7uGLO70hd-k"
+  },
+  {
+   "video_id": "SG5PU3bR86Q",
+   "title": "واتساب تقدر تطلب تقرير بمعلومات حسابك وإعداداتك",
+   "stage": "published",
+   "published_at": "2026-12-02T22:34:26Z",
+   "url": "https://youtu.be/SG5PU3bR86Q"
+  },
+  {
+   "video_id": "XZsUtaSJvgQ",
+   "title": "أوتلوك: عايز ترد تلقائي لما تبقى خارج المكتب؟",
+   "stage": "published",
+   "published_at": "2026-12-02T22:33:09Z",
+   "url": "https://youtu.be/XZsUtaSJvgQ"
+  },
+  {
+   "video_id": "Kb9PKhCNKP0",
+   "title": "عايز تفتح ملفات جوجل درايف من غير إنترنت؟",
+   "stage": "published",
+   "published_at": "2026-12-02T22:31:41Z",
+   "url": "https://youtu.be/Kb9PKhCNKP0"
+  },
+  {
+   "video_id": "4g_9uFUqX3w",
+   "title": "التراجع عن ارسال ايميل gmail",
+   "stage": "published",
+   "published_at": "2026-12-02T22:30:05Z",
+   "url": "https://youtu.be/4g_9uFUqX3w"
+  },
+  {
+   "video_id": "ws4YEt5Qnqo",
+   "title": "جيميل وجوجل بيقولوا إزاي تتجنب الرسايل اللي هدفها التصيّد الاحتيالي",
+   "stage": "published",
+   "published_at": "2026-12-02T22:27:21Z",
+   "url": "https://youtu.be/ws4YEt5Qnqo"
+  },
+  {
+   "video_id": "6XTEooGua1M",
+   "title": "عايز تخبي صورة حساسة في صور جوجل؟",
+   "stage": "published",
+   "published_at": "2026-12-02T21:16:28Z",
+   "url": "https://youtu.be/6XTEooGua1M"
+  },
+  {
+   "video_id": "aekBkipHqmM",
+   "title": "عايز توقف سجل المشاهدة في يوتيوب مؤقتًا؟",
+   "stage": "published",
+   "published_at": "2026-12-02T21:10:54Z",
+   "url": "https://youtu.be/aekBkipHqmM"
+  },
+  {
+   "video_id": "1rXKnmL04FM",
+   "title": "حسابك على جوجل في خطر ومش حاسس؟ خمس خطوات جوجل نفسها بتوصي بيها",
+   "stage": "published",
+   "published_at": "2026-12-02T19:33:33Z",
+   "url": "https://youtu.be/1rXKnmL04FM"
+  },
+  {
+   "video_id": "SuPSUjFKFqU",
+   "title": "عايز تشيل مسلسل أو فيلم من سجل المشاهدة في نتفليكس؟",
+   "stage": "published",
+   "published_at": "2026-12-02T19:21:13Z",
+   "url": "https://youtu.be/SuPSUjFKFqU"
+  },
+  {
+   "video_id": "nJA2l4dbAHQ",
+   "title": "عايز تقفل ملف شخصي في نتفليكس برمز؟",
+   "stage": "published",
+   "published_at": "2026-12-02T19:17:45Z",
+   "url": "https://youtu.be/nJA2l4dbAHQ"
+  },
+  {
+   "video_id": "BYt6lD7k_xM",
+   "title": "زرار واحد في الآيفون يراجع كل اللي بيشوف موقعك وصورك، ويوقفه",
+   "stage": "published",
+   "published_at": "2026-12-02T19:14:55Z",
+   "url": "https://youtu.be/BYt6lD7k_xM"
+  },
+  {
+   "video_id": "Mz7iELnsWQ8",
+   "title": "في طريقة تشوف بيها كل الأجهزة اللي داخلة حسابك على إنستجرام، وتطرد اللي مش بتاعك",
+   "stage": "published",
+   "published_at": "2026-12-02T19:11:48Z",
+   "url": "https://youtu.be/Mz7iELnsWQ8"
+  },
+  {
+   "video_id": "i_pOSzAlnsU",
+   "title": "الموبايل كبير ومش بتوصل لفوق بإيد واحدة؟",
+   "stage": "published",
+   "published_at": "2026-12-02T19:08:07Z",
+   "url": "https://youtu.be/i_pOSzAlnsU"
+  },
+  {
+   "video_id": "OsFG5Ea0KiU",
+   "title": "مسحت قائمة أغاني على سبوتيفاي بالغلط؟ ممكن ترجعها",
+   "stage": "published",
+   "published_at": "2026-12-02T19:02:06Z",
+   "url": "https://youtu.be/OsFG5Ea0KiU"
+  },
+  {
+   "video_id": "fg8xvoIb46Y",
+   "title": "نشاط الاستماع في سبوتيفاي تقدر تفعّله أو توقفه",
+   "stage": "published",
+   "published_at": "2026-12-02T18:58:54Z",
+   "url": "https://youtu.be/fg8xvoIb46Y"
+  },
+  {
+   "video_id": "TtREyHWr3EI",
+   "title": "لسه مسجّل دخولك على نتفليكس في جهاز مش معاك؟",
+   "stage": "published",
+   "published_at": "2026-12-02T18:42:36Z",
+   "url": "https://youtu.be/TtREyHWr3EI"
+  },
+  {
+   "video_id": "jfOwv-ZVJqo",
+   "title": "تحب تعرف لما حد يكتب اسمك على النت؟",
+   "stage": "published",
+   "published_at": "2026-12-02T18:39:34Z",
+   "url": "https://youtu.be/jfOwv-ZVJqo"
+  },
+  {
+   "video_id": "SrMmJurHa6w",
+   "title": "إكسل بيجيب سعر السهم بنفسه، من غير متصفح",
+   "stage": "published",
+   "published_at": "2026-12-02T18:36:20Z",
+   "url": "https://youtu.be/SrMmJurHa6w"
+  },
+  {
+   "video_id": "D5ngAoLx8ac",
+   "title": "بتكتب أرقام مسلسلة في إكسل خلية خلية؟",
+   "stage": "published",
+   "published_at": "2026-12-02T18:33:48Z",
+   "url": "https://youtu.be/D5ngAoLx8ac"
+  },
+  {
+   "video_id": "H_xWUtYEMCI",
+   "title": "بتقدّم عرض لناس لغتهم مختلفة عنك؟",
+   "stage": "published",
+   "published_at": "2026-12-02T18:17:29Z",
+   "url": "https://youtu.be/H_xWUtYEMCI"
+  },
+  {
+   "video_id": "B8TC--nOqGQ",
+   "title": "يوتيوب: الشورتس ماخداه الصفحة الرئيسية؟",
+   "stage": "published",
+   "published_at": "2026-12-02T18:14:45Z",
+   "url": "https://youtu.be/B8TC--nOqGQ"
+  },
+  {
+   "video_id": "5pI-KQDFIWM",
+   "title": "المجلد الآمن في سامسونج مش مجرد ألبوم صور مخفي، تقدر تحط فيه تطبيقات وملفات كمان",
+   "stage": "published",
+   "published_at": "2026-12-02T18:12:05Z",
+   "url": "https://youtu.be/5pI-KQDFIWM"
+  },
+  {
+   "video_id": "i8HVAHUtOZo",
+   "title": "وضع الصيانة سامسونج",
+   "stage": "published",
+   "published_at": "2026-12-02T18:06:55Z",
+   "url": "https://youtu.be/i8HVAHUtOZo"
+  },
+  {
+   "video_id": "Vh5NMOmJ2dc",
+   "title": "ليه زرار «استدعاء الرسالة» في أوتلوك مش بيشتغل معاك؟ ده مش عطل",
+   "stage": "published",
+   "published_at": "2026-12-02T18:03:12Z",
+   "url": "https://youtu.be/Vh5NMOmJ2dc"
+  },
+  {
+   "video_id": "pJu9u83QiyE",
+   "title": "يوتيوب: قناة بتظهرلك في الاقتراحات وانت مش طيقها؟",
+   "stage": "published",
+   "published_at": "2026-12-02T18:00:14Z",
+   "url": "https://youtu.be/pJu9u83QiyE"
+  },
+  {
+   "video_id": "mVCkBtWscKs",
+   "title": "فيسبوك: التحقق من الخصوصية بيخليك تراجع إعدادات الخصوصية والأمان بتاعتك في مكان واحد",
+   "stage": "published",
+   "published_at": "2026-12-02T17:57:35Z",
+   "url": "https://youtu.be/mVCkBtWscKs"
+  },
+  {
+   "video_id": "iqBeqBAUW8Q",
+   "title": "ويندوز: المشاركة القريبة تتيح لك مشاركة المستندات والصور والارتباطات مع الأجهزة القريبة",
+   "stage": "published",
+   "published_at": "2026-12-02T17:53:46Z",
+   "url": "https://youtu.be/iqBeqBAUW8Q"
+  },
+  {
+   "video_id": "5OKO7NssRq0",
+   "title": "أندرويد: تبعت ملفات لآيفون بكويك شير؟ آه، بشروط",
+   "stage": "published",
+   "published_at": "2026-12-02T14:29:53Z",
+   "url": "https://youtu.be/5OKO7NssRq0"
+  },
+  {
+   "video_id": "beNQUF981XE",
+   "title": "أندرويد: موبايلك يتصل بالنت من موبايلك التاني من غير كلمة سر",
+   "stage": "published",
+   "published_at": "2026-12-02T11:27:56Z",
+   "url": "https://youtu.be/beNQUF981XE"
+  },
+  {
+   "video_id": "rLhZnXAiJaQ",
+   "title": "ويندوز: فاكر إن التحديث مش بيتوقف؟ تقدر توقفه مؤقتًا",
+   "stage": "published",
+   "published_at": "2026-12-02T08:21:19Z",
+   "url": "https://youtu.be/rLhZnXAiJaQ"
+  },
+  {
+   "video_id": "JppKrpudb8w",
+   "title": "آيفون: فاكر إن رمز مدة استخدام الجهاز هو نفس رمز فتح الجهاز؟ آبل بتقول لأ.",
+   "stage": "published",
+   "published_at": "2026-12-02T05:14:23Z",
+   "url": "https://youtu.be/JppKrpudb8w"
+  },
+  {
+   "video_id": "q4Nyp3GdgPQ",
+   "title": "سامسونج: موبايلك بيشحن وإنت بتلعب؟ في إعداد بيوقف الشحن مؤقتًا وقت اللعب.",
+   "stage": "published",
+   "published_at": "2026-12-02T02:09:06Z",
+   "url": "https://youtu.be/q4Nyp3GdgPQ"
+  },
+  {
+   "video_id": "q99NqQBfaq0",
+   "title": "آيفون: آي كلاود بيديك مساحة ببلاش؟ وإيه اللي بيقف لما تخلص؟",
+   "stage": "published",
+   "published_at": "2026-12-01T23:03:24Z",
+   "url": "https://youtu.be/q99NqQBfaq0"
+  },
+  {
+   "video_id": "yK1VfU3VQ7g",
+   "title": "أندرويد: فاكر إن أي ملف بتمسحه من تطبيق ملفات جوجل راح للأبد؟ مش دايمًا.",
+   "stage": "published",
+   "published_at": "2026-12-01T21:31:09Z",
+   "url": "https://youtu.be/yK1VfU3VQ7g"
+  },
+  {
+   "video_id": "QugPsedyZEg",
+   "title": "آيفون: فاكر إن نسخة آي كلاود الاحتياطية بتاخد كل حاجة على جهازك؟ آبل بتقول لأ.",
+   "stage": "published",
+   "published_at": "2026-12-01T19:57:31Z",
+   "url": "https://youtu.be/QugPsedyZEg"
+  },
+  {
+   "video_id": "IUn3JtJJVXo",
+   "title": "أندرويد: لو فعّلت معلومات الطوارئ، أي حد ماسك موبايلك المقفول ممكن يشوفها.",
+   "stage": "published",
+   "published_at": "2026-12-01T16:45:19Z",
+   "url": "https://youtu.be/IUn3JtJJVXo"
+  },
+  {
+   "video_id": "r7t-2k3DivQ",
+   "title": "ويندوز: لقطة الشاشة بتروح فين؟",
+   "stage": "published",
+   "published_at": "2026-12-01T13:38:50Z",
+   "url": "https://youtu.be/r7t-2k3DivQ"
+  },
+  {
+   "video_id": "FyzN-xsS_vI",
+   "title": "الوضع الليلي بيوفر بطارية فعلا ولا مجرد شكل؟",
+   "stage": "published",
+   "published_at": "2026-12-01T08:40:27Z",
+   "url": "https://youtu.be/FyzN-xsS_vI"
+  },
+  {
+   "video_id": "awxedA7I8BE",
+   "title": "أندرويد: فاكر إن وحدة تخزين يو إس بي مش بتتفتح على الموبايل؟ جوجل بتقول لأ.",
+   "stage": "published",
+   "published_at": "2026-12-01T02:28:10Z",
+   "url": "https://youtu.be/awxedA7I8BE"
+  },
+  {
+   "video_id": "PwC46BWOE3M",
+   "title": "فاكر إن مشاركة الموقع على خرائط جوجل معناها إنهم يشوفوا نقطة مكانك بس؟ لأ، في أكتر من كده.",
+   "stage": "published",
+   "published_at": "2026-12-01T01:25:41Z",
+   "url": "https://youtu.be/PwC46BWOE3M"
+  },
+  {
+   "video_id": "b-70sTQpJjs",
+   "title": "الشحن يوصل 80 ويوقف",
+   "stage": "published",
+   "published_at": "2026-11-30T23:12:46Z",
+   "url": "https://youtu.be/b-70sTQpJjs"
+  },
+  {
+   "video_id": "QTQblKbhR14",
+   "title": "خرائط جوجل: فاكر إن صاحب المكان هو اللي بيكتب أوقات الزحمة؟ جوجل بتقول لأ.",
+   "stage": "published",
+   "published_at": "2026-11-30T21:12:08Z",
+   "url": "https://youtu.be/QTQblKbhR14"
+  },
+  {
+   "video_id": "2m60BQ31brw",
+   "title": "تحذير: المنتج اللي عليه شارة «شحن دولي» في أمازون مصر ليه شروط لازم تعرفها قبل الشراء.",
+   "stage": "published",
+   "published_at": "2026-11-30T20:30:38Z",
+   "url": "https://youtu.be/2m60BQ31brw"
+  },
+  {
+   "video_id": "3d9zEfxPo38",
+   "title": "واتساب: فاكر إن حظر حد بيمسح الدردشة معاه؟ واتساب بتقول لأ.",
+   "stage": "published",
+   "published_at": "2026-11-30T17:37:03Z",
+   "url": "https://youtu.be/3d9zEfxPo38"
+  },
+  {
+   "video_id": "UwnQppjsvyY",
+   "title": "رقم: خمسة أشخاص بس — ده أقصى عدد تقدر تضيفه في مجموعة عائلتك على جوجل.",
+   "stage": "published",
+   "published_at": "2026-11-30T15:49:55Z",
+   "url": "https://youtu.be/UwnQppjsvyY"
+  },
+  {
+   "video_id": "W4UvaKzNMGc",
+   "title": "خرافة: وضع الطيران بيقفل كل حاجة في الموبايل؟",
+   "stage": "published",
+   "published_at": "2026-11-30T09:41:23Z",
+   "url": "https://youtu.be/W4UvaKzNMGc"
+  },
+  {
+   "video_id": "KX5bbzCYbnQ",
+   "title": "الكمبيوتر بطيء؟ ممكن القرص مليان",
+   "stage": "published",
+   "published_at": "2026-11-30T04:05:12Z",
+   "url": "https://youtu.be/KX5bbzCYbnQ"
+  },
+  {
+   "video_id": "_piKyagTcvM",
+   "title": "موبايل سامسونج مش بيشحن سريع؟ افحص ده",
+   "stage": "published",
+   "published_at": "2026-11-30T03:26:02Z",
+   "url": "https://youtu.be/_piKyagTcvM"
+  },
+  {
+   "video_id": "M5Sbv6-L2AA",
+   "title": "موبايلك بيبطأ بعد سنة؟ السببين الحقيقيين وإيه اللي تجربه ببلاش",
+   "stage": "published",
+   "published_at": "2026-11-30T03:05:46Z",
+   "url": "https://youtu.be/M5Sbv6-L2AA"
+  },
+  {
+   "video_id": "JJ3Ejn6PHVA",
+   "title": "تشفير واتساب: إيه اللي بيحصل لرسالتك لحد ما توصل؟",
+   "stage": "published",
+   "published_at": "2026-11-30T02:44:34Z",
+   "url": "https://youtu.be/JJ3Ejn6PHVA"
+  },
+  {
+   "video_id": "6ze7Nmt_2GY",
+   "title": "الكمبيوتر بياخد وقت يفتح؟ وقف برامج بدء التشغيل",
+   "stage": "published",
+   "published_at": "2026-11-30T02:29:27Z",
+   "url": "https://youtu.be/6ze7Nmt_2GY"
+  },
+  {
+   "video_id": "1ARlvSz2tT8",
+   "title": "هتدي ابنك موبايل؟ Family Link بيراقب الأندرويد — والآيفون لأ",
+   "stage": "published",
+   "published_at": "2026-11-30T01:42:14Z",
+   "url": "https://youtu.be/1ARlvSz2tT8"
+  },
+  {
+   "video_id": "t0BrCdsIAGY",
+   "title": "بطارية اللابتوب بتخلص بسرعة؟ موفر الطاقة في ويندوز حداشر بيطوّل عمرها",
+   "stage": "published",
+   "published_at": "2026-11-30T00:03:04Z",
+   "url": "https://youtu.be/t0BrCdsIAGY"
+  },
+  {
+   "video_id": "yN0XP59a068",
+   "title": "فاكر إن مدير المهام محتاج كنترول ألت ديليت الأول؟ في اختصار بيفتحه مباشرة",
+   "stage": "published",
+   "published_at": "2026-11-29T23:56:34Z",
+   "url": "https://youtu.be/yN0XP59a068"
+  },
+  {
+   "video_id": "fWQBbyhbU4s",
+   "title": "لسه واقف في طابور المرور؟ الخدمات دي على مصر الرقمية",
+   "stage": "published",
+   "published_at": "2026-11-29T23:22:24Z",
+   "url": "https://youtu.be/fWQBbyhbU4s"
+  },
+  {
+   "video_id": "Z2jTxcEimZU",
+   "title": "الباس كي ضد الباسورد: بدون كلمة سر خالص؟",
+   "stage": "published",
+   "published_at": "2026-11-29T12:40:37Z",
+   "url": "https://youtu.be/Z2jTxcEimZU"
+  },
+  {
+   "video_id": "bM8IAp5XJ_U",
+   "title": "فايبر ضد النحاسي: ليه بيحولوا بيتك؟",
+   "stage": "published",
+   "published_at": "2026-11-29T12:36:00Z",
+   "url": "https://youtu.be/bM8IAp5XJ_U"
+  },
+  {
+   "video_id": "FNOvYYP4lsU",
+   "title": "قفل كل التطبيقات بالسحب: بيسرّع موبايلك ولا العكس؟",
+   "stage": "published",
+   "published_at": "2026-11-29T01:49:15Z",
+   "url": "https://youtu.be/FNOvYYP4lsU"
+  },
+  {
+   "video_id": "42iDmVFRTBQ",
+   "title": "الآيفون على الشاحن طول الليل: بيبوّظ البطارية؟",
+   "stage": "published",
+   "published_at": "2026-11-29T00:59:23Z",
+   "url": "https://youtu.be/42iDmVFRTBQ"
+  },
+  {
+   "video_id": "jPLgEdvUJBA",
+   "title": "اعرف نوع الهارد اللي جوه جهازك من إعدادات ويندوز",
+   "stage": "published",
+   "published_at": "2026-11-29T00:47:58Z",
+   "url": "https://youtu.be/jPLgEdvUJBA"
+  },
+  {
+   "video_id": "-6_jP1UhUeE",
+   "title": "٧٠ ألف في التحويلة الواحدة: إنستا باي ولا المحفظة؟",
+   "stage": "published",
+   "published_at": "2026-11-29T00:38:21Z",
+   "url": "https://youtu.be/-6_jP1UhUeE"
+  },
+  {
+   "video_id": "ifDcGZb7rds",
+   "title": "شاومي بيشحن ببطء؟ الأسباب من الصفحة الرسمية",
+   "stage": "published",
+   "published_at": "2026-11-29T00:22:00Z",
+   "url": "https://youtu.be/ifDcGZb7rds"
+  },
+  {
+   "video_id": "XSHQiYjxe_U",
+   "title": "تطبيقات تنضيف الرام: بتسرّع جهازك فعلا؟",
+   "stage": "published",
+   "published_at": "2026-11-29T00:09:56Z",
+   "url": "https://youtu.be/XSHQiYjxe_U"
+  },
+  {
+   "video_id": "jgsIpKaUoB8",
+   "title": "ليه مساحة حساب جوجل بتخلص بسرعة؟",
+   "stage": "published",
+   "published_at": "2026-11-28T23:54:28Z",
+   "url": "https://youtu.be/jgsIpKaUoB8"
+  },
+  {
+   "video_id": "axr8jhBILys",
+   "title": "من غير أنتي فيروس، مين بيفحص تطبيقات موبايلك؟",
+   "stage": "published",
+   "published_at": "2026-11-28T23:26:51Z",
+   "url": "https://youtu.be/axr8jhBILys"
+  },
+  {
+   "video_id": "dhlVPPS7nUM",
+   "title": "اشتكي لأي جهة حكومية من موبايلك، من غير ما تروح",
+   "stage": "published",
+   "published_at": "2026-11-28T23:17:37Z",
+   "url": "https://youtu.be/dhlVPPS7nUM"
+  },
+  {
+   "video_id": "GWqMxQeHhUE",
+   "title": "فاتورة الكهرباء لسه مستنياك في طابور؟ اعرفها من موبايلك في دقيقة",
+   "stage": "published",
+   "published_at": "2026-11-28T23:17:16Z",
+   "url": "https://youtu.be/GWqMxQeHhUE"
+  },
+  {
+   "video_id": "TT2vpnD9v_Y",
+   "title": "التصفح المتخفي بيخبيك من مين بالظبط؟",
+   "stage": "published",
+   "published_at": "2026-11-28T23:16:37Z",
+   "url": "https://youtu.be/TT2vpnD9v_Y"
+  },
+  {
+   "video_id": "ihF424CsM7M",
+   "title": "كابل واحد يشحن كل أجهزتك؟",
+   "stage": "published",
+   "published_at": "2026-11-28T23:16:16Z",
+   "url": "https://youtu.be/ihF424CsM7M"
+  },
+  {
+   "video_id": "XgLsieWfY-M",
+   "title": "الـ5G وصل مصر فعلا؟ إيه اللي اتغير؟",
+   "stage": "published",
+   "published_at": "2026-11-28T23:14:20Z",
+   "url": "https://youtu.be/XgLsieWfY-M"
+  },
+  {
+   "video_id": "c_dnSiIW5uQ",
+   "title": "موبايلك فيه شريحة من غير ما تحط شريحة؟",
+   "stage": "published",
+   "published_at": "2026-11-28T23:14:00Z",
+   "url": "https://youtu.be/c_dnSiIW5uQ"
+  },
+  {
+   "video_id": "jOGxCU6it3c",
+   "title": "التطبيقات واخدة صلاحيات أكتر من اللازم؟ اسحبها",
+   "stage": "published",
+   "published_at": "2026-11-28T23:13:40Z",
+   "url": "https://youtu.be/jOGxCU6it3c"
+  },
+  {
+   "video_id": "sqqYWxlmFIA",
+   "title": "موبايلك ضاع؟ الأداة الرسمية اللي بتجيب مكانه",
+   "stage": "published",
+   "published_at": "2026-11-28T23:13:21Z",
+   "url": "https://youtu.be/sqqYWxlmFIA"
+  },
+  {
+   "video_id": "McjW2kRJTJM",
+   "title": "رسايلك بتوري تمت القراءة؟ ده مش SMS عادي",
+   "stage": "published",
+   "published_at": "2026-11-28T23:12:56Z",
+   "url": "https://youtu.be/McjW2kRJTJM"
+  },
+  {
+   "video_id": "Cy3yrsINhGI",
+   "title": "إزاي تعرف موبايلك واخد من وقتك قد إيه؟",
+   "stage": "published",
+   "published_at": "2026-11-28T22:22:38Z",
+   "url": "https://youtu.be/Cy3yrsINhGI"
+  },
+  {
+   "video_id": "OT8-m19AnWc",
+   "title": "الآيفون قال التخزين مليان؟ متمسحش صور قبل ما تعمل ده",
+   "stage": "published",
+   "published_at": "2026-11-28T22:17:27Z",
+   "url": "https://youtu.be/OT8-m19AnWc"
+  },
+  {
+   "video_id": "_9pp0r0yiWI",
+   "title": "كيف اخلي السماعه تطلع صوت اذا ضاعت",
+   "stage": "published",
+   "published_at": "2026-11-28T22:11:53Z",
+   "url": "https://youtu.be/_9pp0r0yiWI"
+  },
+  {
+   "video_id": "6gL39-PHci8",
+   "title": "ليه التطبيقات كل شوية طالبة تحديث؟",
+   "stage": "published",
+   "published_at": "2026-11-28T22:09:33Z",
+   "url": "https://youtu.be/6gL39-PHci8"
+  },
+  {
+   "video_id": "AY3sDJVgT2o",
+   "title": "النقطة الخضرا اللي فوق شاشة موبايلك معناها إيه؟",
+   "stage": "published",
+   "published_at": "2026-11-28T22:06:33Z",
+   "url": "https://youtu.be/AY3sDJVgT2o"
+  },
+  {
+   "video_id": "cFKZr0FwiBQ",
+   "title": "استرجاع محادثات الواتس اب",
+   "stage": "published",
+   "published_at": "2026-11-28T22:02:43Z",
+   "url": "https://youtu.be/cFKZr0FwiBQ"
+  },
+  {
+   "video_id": "_fUuQZ8ucFA",
+   "title": "جبت موبايل من بره مصر؟ الرسالة دي متتجاهلهاش",
+   "stage": "published",
+   "published_at": "2026-11-28T21:59:04Z",
+   "url": "https://youtu.be/_fUuQZ8ucFA"
+  },
+  {
+   "video_id": "seoadg5cLmo",
+   "title": "ليه الإعلان ده بالذات بيطلعلك؟ جوجل بتوريك",
+   "stage": "published",
+   "published_at": "2026-11-28T21:56:51Z",
+   "url": "https://youtu.be/seoadg5cLmo"
+  },
+  {
+   "video_id": "NvjtQr-tXmQ",
+   "title": "جوجل ماب بيعرف الزحمة من موبايلك إنت — مش من الأقمار",
+   "stage": "published",
+   "published_at": "2026-11-28T21:49:10Z",
+   "url": "https://youtu.be/NvjtQr-tXmQ"
+  },
+  {
+   "video_id": "xzF5GOdE3Hg",
+   "title": "حل مشكلة توقف شحن الايفون عند ٨٠",
+   "stage": "published",
+   "published_at": "2026-11-28T21:43:11Z",
+   "url": "https://youtu.be/xzF5GOdE3Hg"
+  },
+  {
+   "video_id": "QyQ8bA_R5AM",
+   "title": "الفرق بين الشاحن الأصلي والمقلد: ممكن يبوّظ بطاريتك",
+   "stage": "published",
+   "published_at": "2026-11-28T21:34:49Z",
+   "url": "https://youtu.be/QyQ8bA_R5AM"
+  },
+  {
+   "video_id": "syL5NR1clRg",
+   "title": "إشعاراتك بتتقرا من شاشة القفل؟ اقفلها",
+   "stage": "published",
+   "published_at": "2026-11-28T21:09:43Z",
+   "url": "https://youtu.be/syL5NR1clRg"
+  },
+  {
+   "video_id": "UbyVzcR2tNA",
+   "title": "إس إس دي ضد إتش دي دي: ليه جهازك بيفتح في ثواني؟",
+   "stage": "published",
+   "published_at": "2026-11-28T21:02:12Z",
+   "url": "https://youtu.be/UbyVzcR2tNA"
+  },
+  {
+   "video_id": "1i7akXDjPOI",
+   "title": "الموبايل بيسخن في حر مصر؟ ده اللي بيحصل جواه",
+   "stage": "published",
+   "published_at": "2026-11-28T20:58:40Z",
+   "url": "https://youtu.be/1i7akXDjPOI"
+  },
+  {
+   "video_id": "6cnEoev7UuQ",
+   "title": "سماعتك بتقطع في نص الأغنية؟ السبب زحمة الأجهزة على ٢٫٤ جيجاهرتز",
+   "stage": "published",
+   "published_at": "2026-11-28T18:18:16Z",
+   "url": "https://youtu.be/6cnEoev7UuQ"
+  },
+  {
+   "video_id": "6dFyzTjGEJg",
+   "title": "باسورد طويل عادي أقوى من باسورد قصير معقد — كلام NIST الرسمي",
+   "stage": "published",
+   "published_at": "2026-11-28T16:20:09Z",
+   "url": "https://youtu.be/6dFyzTjGEJg"
+  },
+  {
+   "video_id": "wRsSNpduqhw",
+   "title": "إزاي الذكاء الاصطناعي بيحوّل رسالة صوتية لفيديو كامل؟",
+   "stage": "published",
+   "published_at": "2026-11-28T15:50:29Z",
+   "url": "https://youtu.be/wRsSNpduqhw"
+  },
+  {
+   "video_id": "y6yWuhou22M",
+   "title": "الـ QR بيتخدش ويفضل شغال؟ السر في \"تصحيح الأخطاء\"",
+   "stage": "published",
+   "published_at": "2026-11-28T15:41:09Z",
+   "url": "https://youtu.be/y6yWuhou22M"
+  },
+  {
+   "video_id": "J0Cm85Qf6T4",
+   "title": "بتدوس Enter فتفتح الصفحة في ثانية — إيه اللي بيحصل في النص؟",
+   "stage": "published",
+   "published_at": "2026-11-28T15:40:44Z",
+   "url": "https://youtu.be/J0Cm85Qf6T4"
+  },
+  {
+   "video_id": "wcFZ0UVJWyY",
+   "title": "مساعد ذكي بيشتغل بدالك: بيعمل إيه يوميًا؟",
+   "stage": "published",
+   "published_at": "2026-11-28T14:05:38Z",
+   "url": "https://youtu.be/wcFZ0UVJWyY"
+  },
+  {
+   "video_id": "UxRfAiAYttg",
+   "title": "إزاي مساعدين ذكاء اصطناعي بيشتغلوا مع بعض على قناة واحدة؟",
+   "stage": "published",
+   "published_at": "2026-11-28T14:05:18Z",
+   "url": "https://youtu.be/UxRfAiAYttg"
+  },
+  {
+   "video_id": "Zb-LreZPjys",
+   "title": "ميوز من ميتا: مساعد شخصي بيعمل إيه بالظبط؟",
+   "stage": "published",
+   "published_at": "2026-11-28T14:04:51Z",
+   "url": "https://youtu.be/Zb-LreZPjys"
+  },
+  {
+   "video_id": "u6uCIhQDuJA",
+   "title": "فاكر إن موبايلك بيبعت مكانك للقمر؟ GPS بيشتغل بالعكس",
+   "stage": "published",
+   "published_at": "2026-11-27T15:05:15Z",
+   "url": "https://youtu.be/u6uCIhQDuJA"
+  },
+  {
+   "video_id": "X044VBgawf8",
+   "title": "إزاي تعرف حالة بطارية لابتوبك؟",
+   "stage": "published",
+   "published_at": "2026-11-27T15:03:50Z",
+   "url": "https://youtu.be/X044VBgawf8"
+  },
+  {
+   "video_id": "LnQH9Eidt2M",
+   "title": "قفلت تاب بالغلط؟ ارجّعه في ثانية",
+   "stage": "published",
+   "published_at": "2026-11-27T15:03:21Z",
+   "url": "https://youtu.be/LnQH9Eidt2M"
+  },
+  {
+   "video_id": "-L7R7lIbbrs",
+   "title": "حماية حساب جوجل بخطوة واحدة",
+   "stage": "published",
+   "published_at": "2026-11-27T15:00:48Z",
+   "url": "https://youtu.be/-L7R7lIbbrs"
+  },
+  {
+   "video_id": "BbMd12hZBXM",
+   "title": "ليه كروم بيهنّج جهازك؟",
+   "stage": "published",
+   "published_at": "2026-11-27T12:03:58Z",
+   "url": "https://youtu.be/BbMd12hZBXM"
+  },
+  {
+   "video_id": "KxOfZutGrgM",
+   "title": "برامج تنضيف الرام: خدعة؟",
+   "stage": "published",
+   "published_at": "2026-11-27T12:02:35Z",
+   "url": "https://youtu.be/KxOfZutGrgM"
+  },
+  {
+   "video_id": "U7dB4ng-WgQ",
+   "title": "٣ حاجات تسرّع جهازك البطيء",
+   "stage": "published",
+   "published_at": "2026-11-27T12:01:21Z",
+   "url": "https://youtu.be/U7dB4ng-WgQ"
+  },
+  {
+   "video_id": "vKJZqLcLfPE",
+   "title": "ChatGPT بيغلط بثقة؟ لأنه مش بيفهم — بيخمّن الكلمة اللي جاية",
+   "stage": "published",
+   "published_at": "2026-11-27T02:45:21Z",
+   "url": "https://youtu.be/vKJZqLcLfPE"
+  }
+ ],
+ "synced_at": "2026-12-14T15:13:13.900Z"
+}
