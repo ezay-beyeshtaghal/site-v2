@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T08:43:24+02:00",
- "data_as_of": "2026-12-19T08:43:00+02:00",
+ "generated_at": "2026-12-19T10:05:00+02:00",
+ "data_as_of": "2026-12-19T10:04:00+02:00",
  "source": "channel_read_live",
  "pipeline": [
   {
@@ -2277,5 +2277,5 @@
    "url": "https://youtu.be/vKJZqLcLfPE"
   }
  ],
- "synced_at": "2026-12-19T06:56:02.783Z"
+ "synced_at": "2026-12-19T08:27:46.267Z"
 }
