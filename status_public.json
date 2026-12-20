@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-20T15:56:50+02:00",
- "data_as_of": "2026-12-20T15:56:00+02:00",
+ "generated_at": "2026-12-20T16:57:14+02:00",
+ "data_as_of": "2026-12-20T16:57:00+02:00",
  "source": "channel_read_live",
  "pipeline": [
   {
