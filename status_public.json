@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-26T18:02:11+02:00",
- "data_as_of": "2026-12-26T18:02:11+02:00",
- "read_started_at": "2026-12-26T18:02:11+02:00",
+ "generated_at": "2026-12-26T19:03:44+02:00",
+ "data_as_of": "2026-12-26T19:03:44+02:00",
+ "read_started_at": "2026-12-26T19:03:44+02:00",
  "read_duration_s": 0,
  "lag_reason": null,
  "source": "channel_read_live",
@@ -19,8 +19,8 @@
    "label": "55 مسودة — مش داخلة في رقم المنشور"
   }
  },
- "read_at": "2026-12-26T18:02:11+02:00",
- "written_at": "2026-12-26T18:02:11+02:00",
+ "read_at": "2026-12-26T19:03:44+02:00",
+ "written_at": "2026-12-26T19:03:44+02:00",
  "read_to_write_minutes": 0,
  "pipeline": [
   {
@@ -3158,5 +3158,5 @@
    "url": "https://youtu.be/vKJZqLcLfPE"
   }
  ],
- "synced_at": "2026-12-26T16:17:09.058Z"
+ "synced_at": "2026-12-26T17:28:41.261Z"
 }
